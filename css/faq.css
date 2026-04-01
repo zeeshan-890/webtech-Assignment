@@ -1,0 +1,235 @@
+﻿:root {
+	--atelier-ink: #1b1f2a;
+	--atelier-muted: #5d6677;
+	--atelier-primary: #0f4fb8;
+	--atelier-primary-dark: #0a3d8f;
+}
+
+body {
+	font-family: "Inter", sans-serif;
+	color: var(--atelier-ink);
+	background:
+		radial-gradient(1000px 350px at 92% -8%, #dce9ff 0%, transparent 56%),
+		linear-gradient(180deg, #fcfbf9 0%, #f6f8fc 100%);
+}
+
+h1,
+h2,
+h3,
+h4,
+.brand-wordmark {
+	font-family: "Manrope", sans-serif;
+	letter-spacing: -0.02em;
+}
+
+.brand-wordmark {
+	text-transform: uppercase;
+}
+
+.material-symbols-outlined {
+	font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+	vertical-align: middle;
+}
+
+.atelier-nav {
+	backdrop-filter: blur(14px);
+	background: rgba(255, 255, 255, 0.86);
+	border-bottom: 1px solid rgba(15, 79, 184, 0.12);
+}
+
+.navbar-brand.brand-wordmark {
+	color: var(--atelier-primary);
+	font-weight: 800;
+	font-size: clamp(1.15rem, 2.1vw, 1.75rem);
+}
+
+.navbar-brand.brand-wordmark img {
+	height: clamp(2.6rem, 5vw, 4.4rem) !important;
+	width: auto;
+}
+
+.atelier-nav .nav-link {
+	color: #2f394b;
+	font-weight: 600;
+}
+
+.atelier-nav .nav-link.active,
+.atelier-nav .nav-link:hover {
+	color: var(--atelier-primary);
+}
+
+.nav-login {
+	color: #2f394b;
+	font-weight: 600;
+}
+
+.btn-primary {
+	background: linear-gradient(135deg, var(--atelier-primary), #2a6fdb);
+	border: 0;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+	background: linear-gradient(135deg, var(--atelier-primary-dark), #1f5fc2);
+}
+
+.faq-main {
+	padding-top: 6rem;
+}
+
+.hero-kicker {
+	font-size: 0.74rem;
+	text-transform: uppercase;
+	letter-spacing: 0.12em;
+	font-weight: 700;
+	color: var(--atelier-primary);
+}
+
+.hero-block h1 {
+	color: #12203e;
+}
+
+.faq-nav {
+	top: 6.4rem;
+	border-radius: 0.9rem;
+	overflow: hidden;
+	border: 1px solid rgba(15, 79, 184, 0.1);
+	box-shadow: 0 16px 38px rgba(20, 35, 64, 0.08);
+}
+
+.faq-nav .list-group-item {
+	border: 0;
+	background: rgba(255, 255, 255, 0.84);
+	color: #51607d;
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+	font-weight: 600;
+}
+
+.faq-nav .list-group-item.active {
+	background: #dce8fb;
+	color: #194083;
+}
+
+.faq-group {
+	scroll-margin-top: 7.1rem;
+}
+
+.icon-chip {
+	width: 3rem;
+	height: 3rem;
+	border-radius: 999px;
+	background: #dce8fb;
+	color: var(--atelier-primary);
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.faq-content h2 {
+	color: #12203e;
+}
+
+.custom-accordion .accordion-item {
+	border: 1px solid rgba(15, 79, 184, 0.11);
+	border-radius: 0.85rem;
+	overflow: hidden;
+	margin-bottom: 0.75rem;
+	box-shadow: 0 14px 30px rgba(20, 35, 64, 0.07);
+}
+
+.custom-accordion .accordion-button {
+	background: rgba(255, 255, 255, 0.95);
+	color: #223050;
+	font-weight: 700;
+	box-shadow: none;
+	line-height: 1.4;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+	background: #eef3fc;
+	color: #183a7a;
+}
+
+.custom-accordion .accordion-body {
+	color: #5f6a80;
+	line-height: 1.7;
+}
+
+.cta-wrap {
+	padding-top: 3rem;
+	padding-bottom: 4rem;
+}
+
+.cta-panel {
+	position: relative;
+	overflow: hidden;
+	border-radius: 1.2rem;
+	background:
+		radial-gradient(560px 220px at 100% 0%, rgba(126, 178, 255, 0.35), transparent 68%),
+		linear-gradient(135deg, #0a3f93 0%, #0f4fb8 50%, #145fcf 100%);
+	box-shadow: 0 24px 54px rgba(15, 79, 184, 0.26);
+}
+
+.cta-panel::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background-image: linear-gradient(120deg, transparent 0%, rgba(255, 255, 255, 0.12) 120%);
+	pointer-events: none;
+}
+
+.site-footer {
+	background: #eff3f9;
+	border-top: 1px solid rgba(15, 79, 184, 0.12);
+}
+
+.site-footer a {
+	color: #33425f;
+	text-decoration: none;
+}
+
+.site-footer a:hover {
+	color: var(--atelier-primary);
+}
+
+@media (max-width: 991.98px) {
+	.faq-main {
+		padding-top: 5.4rem;
+	}
+}
+
+/* Navbar link underline on hover */
+.atelier-nav .nav-link {
+  position: relative;
+}
+
+.atelier-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0.75rem;
+  right: 0.75rem;
+  bottom: 0.2rem;
+  height: 2px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+
+.atelier-nav .nav-link:hover::after,
+.atelier-nav .nav-link.active::after {
+  transform: scaleX(1);
+}
+
+
+/* Enable robust hover dropdown for navbar */
+@media all and (min-width: 992px) {
+  .atelier-nav .nav-item.dropdown:hover > .dropdown-menu {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    margin-top: 0;
+  }
+}

@@ -1,0 +1,291 @@
+﻿:root {
+	--atelier-ink: #1b1f2a;
+	--atelier-muted: #5d6677;
+	--atelier-primary: #0f4fb8;
+	--atelier-primary-dark: #0a3d8f;
+	--atelier-tertiary: #8d3600;
+}
+
+body {
+	font-family: "Inter", sans-serif;
+	color: var(--atelier-ink);
+	background:
+		radial-gradient(1000px 360px at 92% -8%, #dbe9ff 0%, transparent 56%),
+		linear-gradient(180deg, #fcfbf9 0%, #f6f8fc 100%);
+}
+
+h1,
+h2,
+h3,
+h4,
+.brand-wordmark {
+	font-family: "Manrope", sans-serif;
+	letter-spacing: -0.02em;
+}
+
+.brand-wordmark {
+	text-transform: uppercase;
+}
+
+.material-symbols-outlined {
+	font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+	vertical-align: middle;
+}
+
+.atelier-nav {
+	backdrop-filter: blur(14px);
+	background: rgba(255, 255, 255, 0.86);
+	border-bottom: 1px solid rgba(15, 79, 184, 0.12);
+}
+
+.navbar-brand.brand-wordmark {
+	color: var(--atelier-primary);
+	font-weight: 800;
+	font-size: clamp(1.15rem, 2.1vw, 1.75rem);
+}
+
+.navbar-brand.brand-wordmark img {
+	height: clamp(2.6rem, 5vw, 4.4rem) !important;
+	width: auto;
+}
+
+.atelier-nav .nav-link {
+	color: #2f394b;
+	font-weight: 600;
+}
+
+.atelier-nav .nav-link.active,
+.atelier-nav .nav-link:hover {
+	color: var(--atelier-primary);
+}
+
+.nav-login {
+	color: #2f394b;
+	font-weight: 600;
+}
+
+.btn-primary {
+	background: linear-gradient(135deg, var(--atelier-primary), #2a6fdb);
+	border: 0;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+	background: linear-gradient(135deg, var(--atelier-primary-dark), #1f5fc2);
+}
+
+.campus-main {
+	padding-top: 5.6rem;
+}
+
+.hero-chip {
+	background: #dce8fb;
+	color: #234a90;
+	letter-spacing: 0.08em;
+	font-size: 0.7rem;
+	text-transform: uppercase;
+}
+
+.hero-block h1 {
+	color: #12203e;
+}
+
+.hero-image {
+	border-radius: 1rem;
+	overflow: hidden;
+}
+
+.hero-image img {
+	height: 26rem;
+	object-fit: cover;
+}
+
+.gallery-wrap {
+	background: linear-gradient(180deg, rgba(237, 243, 255, 0.66) 0%, rgba(255, 255, 255, 0.9) 100%);
+}
+
+.gallery-card {
+	box-shadow: 0 16px 35px rgba(20, 35, 64, 0.09);
+}
+
+.tall-card {
+	min-height: 32rem;
+}
+
+.short-card {
+	min-height: 15.3rem;
+}
+
+.gallery-overlay {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+	color: #ffffff;
+	background: linear-gradient(180deg, transparent 30%, rgba(10, 49, 110, 0.72) 100%);
+	opacity: 0;
+	transition: opacity 0.25s ease;
+}
+
+.gallery-card:hover .gallery-overlay {
+	opacity: 1;
+}
+
+.floating-note {
+	position: absolute;
+	left: 1rem;
+	bottom: 1rem;
+	background: rgba(255, 255, 255, 0.88);
+}
+
+.calendar-link {
+	color: var(--atelier-primary);
+	font-weight: 700;
+	text-decoration: none;
+	border-bottom: 2px solid rgba(15, 79, 184, 0.2);
+}
+
+.calendar-link:hover {
+	border-bottom-color: var(--atelier-primary);
+}
+
+.event-card {
+	background: rgba(255, 255, 255, 0.94);
+	border: 1px solid rgba(15, 79, 184, 0.11);
+	box-shadow: 0 16px 35px rgba(20, 35, 64, 0.08);
+}
+
+.event-date {
+	min-width: 5.3rem;
+	border-right: 1px solid rgba(15, 79, 184, 0.13);
+	padding-right: 1rem;
+}
+
+.event-badge-tertiary {
+	background: #ffe7da;
+	color: var(--atelier-tertiary);
+}
+
+.event-badge-primary {
+	background: #dce8fb;
+	color: #163f81;
+}
+
+.clubs-section {
+	background: linear-gradient(145deg, #0b3b91 0%, #0f4fb8 52%, #256dd7 100%);
+}
+
+.club-card {
+	border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.club-card.dark {
+	background: rgba(0, 0, 0, 0.12);
+	color: #ffffff;
+}
+
+.club-card.light {
+	background: rgba(255, 255, 255, 0.95);
+	color: #15284f;
+}
+
+.club-icon {
+	font-size: 2rem;
+}
+
+.story-image-wrap,
+.story-image {
+	border-radius: 1rem;
+	overflow: hidden;
+}
+
+.story-image {
+	max-height: 38rem;
+	object-fit: cover;
+	box-shadow: 0 20px 45px rgba(17, 27, 48, 0.14);
+}
+
+.quote-chip {
+	position: absolute;
+	right: -1rem;
+	bottom: -1rem;
+	max-width: 16rem;
+	background: #8d3600;
+	color: #ffffff;
+	border-radius: 0.75rem;
+	padding: 1rem;
+	box-shadow: 0 16px 30px rgba(17, 27, 48, 0.2);
+}
+
+.text-tertiary {
+	color: var(--atelier-tertiary);
+}
+
+.site-footer {
+	background: #eff3f9;
+	border-top: 1px solid rgba(15, 79, 184, 0.12);
+}
+
+.site-footer a {
+	color: #33425f;
+	text-decoration: none;
+}
+
+.site-footer a:hover {
+	color: var(--atelier-primary);
+}
+
+@media (max-width: 991.98px) {
+	.hero-image img {
+		height: 20rem;
+	}
+
+	.event-date {
+		border-right: 0;
+		padding-right: 0;
+	}
+
+	.tall-card,
+	.short-card {
+		min-height: 16.5rem;
+	}
+
+	.campus-main {
+		padding-top: 5.2rem;
+	}
+}
+
+/* Navbar link underline on hover */
+.atelier-nav .nav-link {
+  position: relative;
+}
+
+.atelier-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0.75rem;
+  right: 0.75rem;
+  bottom: 0.2rem;
+  height: 2px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+
+.atelier-nav .nav-link:hover::after,
+.atelier-nav .nav-link.active::after {
+  transform: scaleX(1);
+}
+
+
+/* Enable robust hover dropdown for navbar */
+@media all and (min-width: 992px) {
+  .atelier-nav .nav-item.dropdown:hover > .dropdown-menu {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    margin-top: 0;
+  }
+}

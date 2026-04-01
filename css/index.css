@@ -1,0 +1,313 @@
+:root {
+  --atelier-ink: #1b1f2a;
+  --atelier-muted: #5d6677;
+  --atelier-primary: #0f4fb8;
+  --atelier-primary-dark: #0a3d8f;
+  --atelier-soft: #eef3fb;
+  --atelier-warm: #f8f6f2;
+  --atelier-card: #ffffff;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: var(--atelier-ink);
+  background:
+    radial-gradient(1200px 450px at 90% -10%, #d9e9ff 0%, transparent 55%),
+    linear-gradient(180deg, #fcfbf9 0%, #f7f8fb 100%);
+}
+
+h1,
+h2,
+h3,
+h4,
+.brand-wordmark {
+  font-family: "Manrope", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.brand-wordmark {
+  text-transform: uppercase;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  vertical-align: middle;
+}
+
+.py-lg-7 {
+  padding-top: 7rem !important;
+  padding-bottom: 7rem !important;
+}
+
+.atelier-nav {
+  backdrop-filter: blur(14px);
+  background: rgba(255, 255, 255, 0.82);
+  border-bottom: 1px solid rgba(15, 79, 184, 0.12);
+}
+
+.navbar-brand.brand-wordmark {
+  color: var(--atelier-primary);
+  font-weight: 800;
+  font-size: clamp(1.15rem, 2.1vw, 1.75rem);
+}
+
+.navbar-brand.brand-wordmark img {
+  height: clamp(2.6rem, 5vw, 4.4rem) !important;
+  width: auto;
+}
+
+.atelier-nav .nav-link {
+  color: #2f394b;
+  font-weight: 600;
+}
+
+.atelier-nav .nav-link.active,
+.atelier-nav .nav-link:hover {
+  color: var(--atelier-primary);
+}
+
+.nav-login {
+  color: #2f394b;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--atelier-primary), #2a6fdb);
+  border: 0;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: linear-gradient(135deg, var(--atelier-primary-dark), #1f5fc2);
+}
+
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-chip {
+  background: #dce8fb;
+  color: #234a90;
+  letter-spacing: 0.08em;
+  font-size: 0.7rem;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 0.55rem 0.9rem;
+}
+
+.hero-title {
+  color: #12203e;
+}
+
+.hero-subtitle {
+  color: #56627a;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.hero-media {
+  border-radius: 1.2rem;
+  overflow: hidden;
+}
+
+.hero-media img {
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.metric-box {
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(15, 79, 184, 0.12);
+  border-radius: 0.8rem;
+  padding: 0.9rem;
+  height: 100%;
+}
+
+.metric-box h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: var(--atelier-primary);
+}
+
+.metric-box p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--atelier-muted);
+}
+
+.section-soft {
+  background: linear-gradient(180deg, rgba(238, 243, 251, 0.6) 0%, rgba(255, 255, 255, 0.8) 100%);
+}
+
+.section-number {
+  font-size: clamp(2.4rem, 8vw, 6rem);
+  font-weight: 800;
+  line-height: 0.9;
+  color: rgba(15, 79, 184, 0.15);
+}
+
+.benefit-card {
+  border-radius: 1rem;
+  background: var(--atelier-card);
+  box-shadow: 0 16px 35px rgba(19, 35, 66, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.benefit-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 40px rgba(15, 79, 184, 0.14);
+}
+
+.benefit-icon {
+  color: var(--atelier-primary);
+  font-size: 2rem;
+}
+
+.section-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  font-weight: 700;
+  color: var(--atelier-primary);
+}
+
+.course-card {
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 14px 35px rgba(17, 23, 39, 0.09);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.course-card img {
+  object-fit: cover;
+  height: 240px;
+}
+
+.course-card.featured img {
+  height: 330px;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 22px 40px rgba(17, 23, 39, 0.14);
+}
+
+.price-tag {
+  color: var(--atelier-primary);
+  font-weight: 800;
+}
+
+.testimonial-card {
+  border-radius: 1rem;
+  box-shadow: 0 14px 28px rgba(16, 33, 66, 0.08);
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 2.8rem;
+  height: 2.8rem;
+  top: -3.4rem;
+  background: var(--atelier-primary);
+  border-radius: 999px;
+  opacity: 1;
+}
+
+.carousel-control-prev {
+  left: auto;
+  right: 3.5rem;
+}
+
+.carousel-control-next {
+  right: 0;
+}
+
+.cta-panel {
+  border-radius: 1.25rem;
+  background:
+    radial-gradient(600px 220px at 100% 0%, rgba(113, 169, 255, 0.45), transparent 65%),
+    linear-gradient(135deg, #0a3f93 0%, #0f4fb8 48%, #145fcf 100%);
+  box-shadow: 0 22px 55px rgba(15, 79, 184, 0.28);
+}
+
+.site-footer {
+  background: #f0f3f8;
+  border-top: 1px solid rgba(15, 79, 184, 0.12);
+}
+
+.site-footer a {
+  color: #33425f;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: var(--atelier-primary);
+}
+
+@media (max-width: 991.98px) {
+  .hero-section {
+    min-height: auto;
+  }
+
+  .course-card.featured img {
+    height: 260px;
+  }
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    position: static;
+    margin-top: 1rem;
+    display: inline-flex;
+  }
+
+  #testimonialCarousel {
+    text-align: center;
+  }
+}
+
+/* Navbar link underline on hover */
+.atelier-nav .nav-link {
+  position: relative;
+}
+
+.atelier-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0.75rem;
+  right: 0.75rem;
+  bottom: 0.2rem;
+  height: 2px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+
+.atelier-nav .nav-link:hover::after,
+.atelier-nav .nav-link.active::after {
+  transform: scaleX(1);
+}
+
+/* Enable hover dropdown for navbar */
+@media all and (min-width: 992px) {
+  .atelier-nav .dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0;
+  }
+  .atelier-nav .dropdown-menu {
+    border: 1px solid rgba(15, 79, 184, 0.12);
+    box-shadow: 0 10px 25px rgba(19, 35, 66, 0.08);
+    border-radius: 0.5rem;
+  }
+}
+
+/* Enable robust hover dropdown for navbar */
+@media all and (min-width: 992px) {
+  .atelier-nav .nav-item.dropdown:hover > .dropdown-menu {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    margin-top: 0;
+  }
+}

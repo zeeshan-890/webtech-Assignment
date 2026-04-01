@@ -1,0 +1,11 @@
+
+
+/* Enable robust hover dropdown for navbar */
+@media all and (min-width: 992px) {
+  .atelier-nav .nav-item.dropdown:hover > .dropdown-menu {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    margin-top: 0;
+  }
+}

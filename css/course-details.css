@@ -1,0 +1,300 @@
+﻿:root {
+	--atelier-ink: #1b1f2a;
+	--atelier-muted: #5d6677;
+	--atelier-primary: #0f4fb8;
+	--atelier-primary-dark: #0a3d8f;
+}
+
+body {
+	font-family: "Inter", sans-serif;
+	color: var(--atelier-ink);
+	background:
+		radial-gradient(1000px 330px at 90% -5%, #d7e7ff 0%, transparent 58%),
+		linear-gradient(180deg, #fbfaf8 0%, #f6f8fc 100%);
+}
+
+h1,
+h2,
+h3,
+h4,
+.brand-wordmark {
+	font-family: "Manrope", sans-serif;
+	letter-spacing: -0.02em;
+}
+
+.brand-wordmark {
+	text-transform: uppercase;
+}
+
+.material-symbols-outlined {
+	font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+	vertical-align: middle;
+}
+
+.material-symbols-outlined.fill {
+	font-variation-settings: "FILL" 1, "wght" 500, "GRAD" 0, "opsz" 24;
+}
+
+.atelier-nav {
+	backdrop-filter: blur(14px);
+	background: rgba(255, 255, 255, 0.86);
+	border-bottom: 1px solid rgba(15, 79, 184, 0.12);
+}
+
+.navbar-brand.brand-wordmark {
+	color: var(--atelier-primary);
+	font-weight: 800;
+	font-size: clamp(1.15rem, 2.1vw, 1.75rem);
+}
+
+.navbar-brand.brand-wordmark img {
+	height: clamp(2.6rem, 5vw, 4.4rem) !important;
+	width: auto;
+}
+
+.atelier-nav .nav-link {
+	color: #2f394b;
+	font-weight: 600;
+}
+
+.atelier-nav .nav-link.active,
+.atelier-nav .nav-link:hover {
+	color: var(--atelier-primary);
+}
+
+.nav-login {
+	color: #2f394b;
+	font-weight: 600;
+}
+
+.btn-primary {
+	background: linear-gradient(135deg, var(--atelier-primary), #2a6fdb);
+	border: 0;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+	background: linear-gradient(135deg, var(--atelier-primary-dark), #1f5fc2);
+}
+
+.course-hero {
+	margin-top: 3.9rem;
+	background: linear-gradient(140deg, #08357f 0%, #0f4fb8 54%, #246dd8 100%);
+}
+
+.hero-crumbs {
+	--bs-breadcrumb-divider: ">";
+}
+
+.hero-crumbs a,
+.hero-crumbs .breadcrumb-item,
+.hero-crumbs .breadcrumb-item.active {
+	color: rgba(230, 238, 255, 0.78);
+	text-decoration: none;
+}
+
+.hero-title {
+	max-width: 24ch;
+}
+
+.hero-subtitle {
+	color: rgba(230, 238, 255, 0.86);
+	max-width: 42ch;
+}
+
+.hero-instructor-avatar {
+	width: 3rem;
+	height: 3rem;
+	border-radius: 999px;
+	object-fit: cover;
+	border: 2px solid rgba(215, 226, 255, 0.95);
+}
+
+.course-content-wrap {
+	margin-top: -3.7rem;
+}
+
+.content-card {
+	background: rgba(255, 255, 255, 0.94);
+	border: 1px solid rgba(15, 79, 184, 0.11);
+	border-radius: 1rem;
+	box-shadow: 0 20px 44px rgba(18, 31, 57, 0.1);
+}
+
+.section-title {
+	color: #12203e;
+	font-weight: 800;
+}
+
+.custom-accordion .accordion-item {
+	border: 1px solid rgba(15, 79, 184, 0.12);
+	border-radius: 0.85rem;
+	overflow: hidden;
+	margin-bottom: 0.8rem;
+}
+
+.custom-accordion .accordion-button {
+	background: #eef3fc;
+	color: #203156;
+	font-weight: 700;
+	box-shadow: none;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+	background: #e8f0fd;
+	color: #122a59;
+}
+
+.custom-accordion .accordion-body {
+	background: #ffffff;
+}
+
+.lecture-list .list-group-item {
+	border: 0;
+	border-bottom: 1px solid rgba(15, 79, 184, 0.09);
+	padding-left: 0;
+	padding-right: 0;
+}
+
+.lecture-list .list-group-item:last-child {
+	border-bottom: 0;
+}
+
+.instructor-block {
+	border-top: 1px solid rgba(15, 79, 184, 0.13);
+}
+
+.instructor-photo {
+	width: 10rem;
+	height: 10rem;
+	border-radius: 1rem;
+	object-fit: cover;
+	box-shadow: 0 14px 30px rgba(17, 27, 48, 0.15);
+}
+
+.purchase-card {
+	top: 6.5rem;
+	background: rgba(255, 255, 255, 0.95);
+	border: 1px solid rgba(15, 79, 184, 0.12);
+	border-radius: 1rem;
+	overflow: hidden;
+	box-shadow: 0 24px 48px rgba(17, 27, 48, 0.17);
+}
+
+.preview-area {
+	position: relative;
+	background: #111b2f;
+}
+
+.preview-area img {
+	opacity: 0.62;
+}
+
+.preview-play {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 3.3rem;
+	height: 3.3rem;
+	border-radius: 999px;
+	background: rgba(255, 255, 255, 0.2);
+	color: #ffffff;
+	backdrop-filter: blur(5px);
+	border: 0;
+}
+
+.preview-play:hover {
+	background: rgba(255, 255, 255, 0.28);
+	color: #ffffff;
+}
+
+.preview-label {
+	position: absolute;
+	bottom: 0.7rem;
+	width: 100%;
+	text-align: center;
+	color: #ffffff;
+	font-weight: 700;
+}
+
+.discount-badge {
+	background: #ffe3d3;
+	color: #763000;
+}
+
+.includes-list li {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.includes-list .material-symbols-outlined {
+	color: #7f8ca8;
+}
+
+.spec-label {
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: #7d8aa7;
+	font-size: 0.65rem;
+	font-weight: 700;
+}
+
+.site-footer {
+	background: #eff3f9;
+	border-top: 1px solid rgba(15, 79, 184, 0.12);
+}
+
+.site-footer a {
+	color: #33425f;
+	text-decoration: none;
+}
+
+.site-footer a:hover {
+	color: var(--atelier-primary);
+}
+
+@media (max-width: 991.98px) {
+	.course-content-wrap {
+		margin-top: -2.2rem;
+	}
+
+	.purchase-card {
+		position: static !important;
+	}
+}
+
+/* Navbar link underline on hover */
+.atelier-nav .nav-link {
+  position: relative;
+}
+
+.atelier-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0.75rem;
+  right: 0.75rem;
+  bottom: 0.2rem;
+  height: 2px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+
+.atelier-nav .nav-link:hover::after,
+.atelier-nav .nav-link.active::after {
+  transform: scaleX(1);
+}
+
+
+/* Enable robust hover dropdown for navbar */
+@media all and (min-width: 992px) {
+  .atelier-nav .nav-item.dropdown:hover > .dropdown-menu {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    margin-top: 0;
+  }
+}

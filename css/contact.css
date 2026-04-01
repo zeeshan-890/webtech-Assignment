@@ -1,0 +1,238 @@
+﻿:root {
+	--atelier-ink: #1b1f2a;
+	--atelier-muted: #5d6677;
+	--atelier-primary: #0f4fb8;
+	--atelier-primary-dark: #0a3d8f;
+	--atelier-soft: #eef3fb;
+	--atelier-panel: #ffffff;
+}
+
+body {
+	font-family: "Inter", sans-serif;
+	color: var(--atelier-ink);
+	background:
+		radial-gradient(1000px 360px at 90% 0%, #dbe9ff 0%, transparent 58%),
+		linear-gradient(180deg, #fcfbf9 0%, #f6f8fc 100%);
+}
+
+h1,
+h2,
+h3,
+h4,
+.brand-wordmark {
+	font-family: "Manrope", sans-serif;
+	letter-spacing: -0.02em;
+}
+
+.material-symbols-outlined {
+	font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+	vertical-align: middle;
+}
+
+.atelier-nav {
+	backdrop-filter: blur(14px);
+	background: rgba(255, 255, 255, 0.86);
+	border-bottom: 1px solid rgba(15, 79, 184, 0.12);
+}
+
+.brand-wordmark {
+	color: var(--atelier-primary);
+	font-weight: 800;
+	text-transform: uppercase;
+}
+
+.navbar-brand.brand-wordmark {
+	font-size: clamp(1.15rem, 2.1vw, 1.75rem);
+}
+
+.navbar-brand.brand-wordmark img {
+	height: clamp(2.6rem, 5vw, 4.4rem) !important;
+	width: auto;
+}
+
+.atelier-nav .nav-link {
+	color: #2f394b;
+	font-weight: 600;
+}
+
+.atelier-nav .nav-link:hover,
+.atelier-nav .nav-link.active {
+	color: var(--atelier-primary);
+}
+
+.nav-login {
+	color: #2f394b;
+	font-weight: 600;
+}
+
+.btn-primary {
+	background: linear-gradient(135deg, var(--atelier-primary), #2a6fdb);
+	border: 0;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+	background: linear-gradient(135deg, var(--atelier-primary-dark), #1f5fc2);
+}
+
+.contact-main {
+	padding-top: 6.5rem;
+}
+
+.hero-title {
+	color: #12203e;
+}
+
+.section-kicker {
+	font-size: 0.72rem;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.12em;
+	color: #75809a;
+}
+
+.contact-panel,
+.form-shell {
+	background: rgba(255, 255, 255, 0.82);
+	border: 1px solid rgba(15, 79, 184, 0.1);
+	border-radius: 1.1rem;
+	box-shadow: 0 22px 45px rgba(20, 35, 64, 0.08);
+	padding: 1.5rem;
+}
+
+.icon-link-box {
+	width: 2.75rem;
+	height: 2.75rem;
+	border-radius: 0.7rem;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	color: #30405f;
+	text-decoration: none;
+	background: #edf2fb;
+	transition: all 0.2s ease;
+}
+
+.icon-link-box:hover {
+	color: #ffffff;
+	background: var(--atelier-primary);
+}
+
+.accent-media {
+	border: 1px solid rgba(15, 79, 184, 0.12);
+}
+
+.form-control,
+.form-select {
+	border: 1px solid rgba(15, 79, 184, 0.14);
+	background: #f6f8fd;
+}
+
+.form-control:focus,
+.form-select:focus {
+	border-color: rgba(15, 79, 184, 0.42);
+	box-shadow: 0 0 0 0.25rem rgba(15, 79, 184, 0.12);
+	background: #ffffff;
+}
+
+.map-shell {
+	height: 420px;
+	border: 1px solid rgba(15, 79, 184, 0.12);
+	box-shadow: 0 24px 50px rgba(20, 35, 64, 0.1);
+}
+
+.map-image {
+	filter: grayscale(0.2) brightness(1.05);
+}
+
+.map-pin {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+
+.map-badge {
+	background: #ffffff;
+	border: 1px solid rgba(15, 79, 184, 0.18);
+	border-radius: 0.7rem;
+	box-shadow: 0 12px 25px rgba(20, 35, 64, 0.14);
+	color: var(--atelier-primary);
+	font-weight: 800;
+	padding: 0.35rem 0.8rem;
+	margin-bottom: 0.45rem;
+}
+
+.pin-icon {
+	color: var(--atelier-primary);
+	font-size: 3rem;
+	font-variation-settings: "FILL" 1, "wght" 500, "GRAD" 0, "opsz" 24;
+}
+
+.map-note {
+	position: absolute;
+	top: 1rem;
+	left: 1rem;
+	background: rgba(255, 255, 255, 0.88);
+	border: 1px solid rgba(15, 79, 184, 0.16);
+	border-radius: 0.6rem;
+	padding: 0.6rem 0.75rem;
+}
+
+.site-footer {
+	background: #eff3f9;
+	border-top: 1px solid rgba(15, 79, 184, 0.12);
+}
+
+.site-footer a {
+	color: #33425f;
+	text-decoration: none;
+}
+
+.site-footer a:hover {
+	color: var(--atelier-primary);
+}
+
+@media (max-width: 991.98px) {
+	.contact-main {
+		padding-top: 5.8rem;
+	}
+
+	.hero-title {
+		font-size: clamp(2.2rem, 10vw, 3.4rem);
+	}
+}
+
+/* Navbar link underline on hover */
+.atelier-nav .nav-link {
+  position: relative;
+}
+
+.atelier-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0.75rem;
+  right: 0.75rem;
+  bottom: 0.2rem;
+  height: 2px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+
+.atelier-nav .nav-link:hover::after,
+.atelier-nav .nav-link.active::after {
+  transform: scaleX(1);
+}
+
+
+/* Enable robust hover dropdown for navbar */
+@media all and (min-width: 992px) {
+  .atelier-nav .nav-item.dropdown:hover > .dropdown-menu {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    margin-top: 0;
+  }
+}

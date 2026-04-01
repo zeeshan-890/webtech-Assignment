@@ -1,0 +1,535 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>synergix | Courses</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+	<link href="../css/courses.css" rel="stylesheet">
+</head>
+<body>
+	<nav class="navbar navbar-expand-lg fixed-top atelier-nav">
+		<div class="container-xxl py-2">
+			<a class="navbar-brand brand-wordmark" href="../index.html"><img src="../images/logo.png" alt="synergix logo" height="34" class="d-inline-block align-middle me-2">synergix</a>
+			<button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="material-symbols-outlined">menu</span>
+			</button>
+
+			<div class="collapse navbar-collapse" id="mainNav">
+				<ul class="navbar-nav ms-auto gap-lg-3 mt-3 mt-lg-0">
+<li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+<li class="nav-item dropdown">
+            <a class="nav-link active dropdown-toggle d-flex align-items-center" href="courses.html" id="navbarDropdownCourses" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Courses<span class="material-symbols-outlined ms-1" style="font-size: 1.1em; line-height: 1;">expand_more</span>
+            </a>
+            <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="navbarDropdownCourses">
+              <li><a class="dropdown-item" href="courses.html">All Courses</a></li>
+              <li><a class="dropdown-item" href="course-details.html">Sample Course</a></li>
+            </ul>
+          </li>
+<li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle d-flex align-items-center" href="campus.html" id="navbarDropdownCampus" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Campus<span class="material-symbols-outlined ms-1" style="font-size: 1.1em; line-height: 1;">expand_more</span>
+            </a>
+            <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="navbarDropdownCampus">
+              <li><a class="dropdown-item" href="campus.html">Campus Life</a></li>
+              <li><a class="dropdown-item" href="testimonials.html">Success Stories</a></li>
+            </ul>
+          </li>
+<li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle d-flex align-items-center" href="faculty.html" id="navbarDropdownFaculty" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Faculty<span class="material-symbols-outlined ms-1" style="font-size: 1.1em; line-height: 1;">expand_more</span>
+            </a>
+            <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="navbarDropdownFaculty">
+              <li><a class="dropdown-item" href="faculty.html">Current Faculty</a></li>
+              <li><a class="dropdown-item" href="jobs.html">Job Openings</a></li>
+            </ul>
+          </li>
+<li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+<li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle d-flex align-items-center" href="contact.html" id="navbarDropdownSupport" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Support<span class="material-symbols-outlined ms-1" style="font-size: 1.1em; line-height: 1;">expand_more</span>
+            </a>
+            <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="navbarDropdownSupport">
+              <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+              <li><a class="dropdown-item" href="contact.html">Contact Us</a></li>
+            </ul>
+          </li>
+</ul>
+			</div>
+		</div>
+	</nav>
+
+	<main class="courses-main">
+		<section class="hero-block py-5">
+			<div class="container-xxl pt-5">
+				<p class="catalog-label mb-2">Course Catalog 2026</p>
+				<h1 class="display-4 fw-bold mb-3">Courses Built For Real Progress.</h1>
+				<p class="lead text-secondary-emphasis col-lg-8 mb-0">
+					Whether you are changing careers, leveling up in your current role, or building confidence from scratch, these courses are designed to be practical, clear, and genuinely useful in day-to-day work.
+				</p>
+			</div>
+		</section>
+
+		<section class="pb-5">
+			<div class="container-xxl">
+				<div class="row g-4 g-xl-5 align-items-start">
+					<aside class="col-lg-3">
+						<div class="filter-panel">
+							<form id="courseFilters" class="mb-3 d-grid gap-4">
+								<div class="filter-group">
+									<h2 class="h6 mb-3 panel-title">Choose Your Level</h2>
+									<div class="d-grid gap-2">
+										<div class="form-check">
+											<input class="form-check-input" type="checkbox" id="level-beginner" name="level" value="beginner">
+											<label class="form-check-label" for="level-beginner">Beginner</label>
+										</div>
+										<div class="form-check">
+											<input class="form-check-input" type="checkbox" id="level-intermediate" name="level" value="intermediate">
+											<label class="form-check-label" for="level-intermediate">Intermediate</label>
+										</div>
+										<div class="form-check">
+											<input class="form-check-input" type="checkbox" id="level-advanced" name="level" value="advanced">
+											<label class="form-check-label" for="level-advanced">Advanced</label>
+										</div>
+									</div>
+								</div>
+
+								<div class="filter-group">
+									<h2 class="h6 mb-3 panel-title">Choose A Category</h2>
+									<div class="d-grid gap-2">
+										<div class="form-check">
+											<input class="form-check-input" type="checkbox" id="cat-tech" name="category" value="tech">
+											<label class="form-check-label" for="cat-tech">Tech and Product</label>
+										</div>
+										<div class="form-check">
+											<input class="form-check-input" type="checkbox" id="cat-business" name="category" value="business">
+											<label class="form-check-label" for="cat-business">Business</label>
+										</div>
+										<div class="form-check">
+											<input class="form-check-input" type="checkbox" id="cat-arts" name="category" value="arts">
+											<label class="form-check-label" for="cat-arts">Arts</label>
+										</div>
+									</div>
+								</div>
+
+								<div class="filter-group">
+									<h2 class="h6 mb-3 panel-title">Choose Your Budget</h2>
+									<div class="d-grid gap-2">
+										<div class="form-check">
+											<input class="form-check-input" type="checkbox" id="price-under-200" name="price" value="under-200">
+											<label class="form-check-label" for="price-under-200">Under $200</label>
+										</div>
+										<div class="form-check">
+											<input class="form-check-input" type="checkbox" id="price-200-399" name="price" value="200-399">
+											<label class="form-check-label" for="price-200-399">$200 - $399</label>
+										</div>
+										<div class="form-check">
+											<input class="form-check-input" type="checkbox" id="price-400-plus" name="price" value="400-plus">
+											<label class="form-check-label" for="price-400-plus">$400 and above</label>
+										</div>
+									</div>
+								</div>
+							</form>
+
+							<div class="d-grid gap-2 filter-actions">
+								<button type="button" class="btn btn-primary btn-sm" id="applyCourseFilter">Apply Filters</button>
+								<button type="button" class="btn btn-outline-dark btn-sm" id="clearCourseFilter">Reset Filters</button>
+							</div>
+							<p class="small text-secondary-emphasis mb-0 mt-3" id="filterResultCount">Showing all courses. Select filters and click Apply.</p>
+						</div>
+					</aside>
+
+					<div class="col-lg-9">
+						<div class="level-order-nav mb-4">
+							<a class="level-order-chip" href="#section-beginner">Beginners</a>
+							<a class="level-order-chip" href="#section-intermediate">Intermediate</a>
+							<a class="level-order-chip" href="#section-advanced">Advanced</a>
+						</div>
+
+						<section class="level-section mb-5" id="section-beginner" data-level-section="beginner">
+							<div class="level-section-head d-flex justify-content-between align-items-end mb-3">
+								<h2 class="h3 mb-0">Beginners</h2>
+								<span class="small text-secondary-emphasis">Build confidence step by step</span>
+							</div>
+							<p class="small text-secondary-emphasis mb-4">Start here if you want a clear path, simpler explanations, and enough practice to feel comfortable before moving into deeper technical or strategic work.</p>
+							<div class="row g-4">
+								<div class="col-md-6 col-xl-4 course-item" data-course-level="beginner" data-course-category="arts" data-course-price="149">
+									<article class="card border-0 h-100 course-card">
+										<div class="position-relative">
+											<img class="card-img-top" src="../images/business_strategy.png" alt="Modern Minimalist Theory">
+											<span class="badge category-badge">Arts</span>
+											<span class="badge level-badge">Beginner</span>
+										</div>
+										<div class="card-body p-4 d-flex flex-column">
+											<h3 class="h5 mb-2">Modern Minimalist Theory</h3>
+											<p class="small text-secondary-emphasis mb-4">Understand why simple design works so well, and learn how to create clean layouts that feel polished instead of empty.</p>
+											<div class="d-flex align-items-center gap-2 mb-4">
+												<img class="instructor-avatar" src="../images/male_professor.png" alt="Julian Beck">
+												<span class="small fw-semibold">Julian Beck</span>
+											</div>
+											<div class="d-flex justify-content-between align-items-center mb-3">
+												<span class="small text-secondary-emphasis">Course Fee</span>
+												<span class="course-price">$149</span>
+											</div>
+											<button class="btn btn-primary w-100 mt-auto">Enroll Now</button>
+										</div>
+									</article>
+								</div>
+
+								<div class="col-md-6 col-xl-4 course-item" data-course-level="beginner" data-course-category="business" data-course-price="179">
+									<article class="card border-0 h-100 course-card">
+										<div class="position-relative">
+											<img class="card-img-top" src="../images/business_strategy.png" alt="Leadership in Hybrid Teams">
+											<span class="badge category-badge">Business</span>
+											<span class="badge level-badge">Beginner</span>
+										</div>
+										<div class="card-body p-4 d-flex flex-column">
+											<h3 class="h5 mb-2">Leadership in Hybrid Teams</h3>
+											<p class="small text-secondary-emphasis mb-4">Learn practical ways to run meetings, communicate clearly, and keep both remote and in-office teammates aligned.</p>
+											<div class="d-flex align-items-center gap-2 mb-4">
+												<img class="instructor-avatar" src="../images/male_professor.png" alt="David Chen">
+												<span class="small fw-semibold">David Chen</span>
+											</div>
+											<div class="d-flex justify-content-between align-items-center mb-3">
+												<span class="small text-secondary-emphasis">Course Fee</span>
+												<span class="course-price">$179</span>
+											</div>
+											<button class="btn btn-primary w-100 mt-auto">Enroll Now</button>
+										</div>
+									</article>
+								</div>
+
+								<div class="col-md-6 col-xl-4 course-item" data-course-level="beginner" data-course-category="tech" data-course-price="129">
+									<article class="card border-0 h-100 course-card">
+										<div class="position-relative">
+											<img class="card-img-top" src="../images/programming_students.png" alt="Digital Learning Foundations">
+											<span class="badge category-badge">Tech</span>
+											<span class="badge level-badge">Beginner</span>
+										</div>
+										<div class="card-body p-4 d-flex flex-column">
+											<h3 class="h5 mb-2">Digital Learning Foundations</h3>
+											<p class="small text-secondary-emphasis mb-4">Build better study habits, organize your projects, and learn a workflow that helps you finish what you start.</p>
+											<div class="d-flex align-items-center gap-2 mb-4">
+												<img class="instructor-avatar" src="../images/female_professor.png" alt="Ava Reynolds">
+												<span class="small fw-semibold">Ava Reynolds</span>
+											</div>
+											<div class="d-flex justify-content-between align-items-center mb-3">
+												<span class="small text-secondary-emphasis">Course Fee</span>
+												<span class="course-price">$129</span>
+											</div>
+											<button class="btn btn-primary w-100 mt-auto">Enroll Now</button>
+										</div>
+									</article>
+								</div>
+							</div>
+						</section>
+
+						<section class="level-section mb-5" id="section-intermediate" data-level-section="intermediate">
+							<div class="level-section-head d-flex justify-content-between align-items-end mb-3">
+								<h2 class="h3 mb-0">Intermediate</h2>
+								<span class="small text-secondary-emphasis">Turn knowledge into consistent results</span>
+							</div>
+							<p class="small text-secondary-emphasis mb-4">These courses are for learners who know the basics and now want stronger execution, better decision-making, and projects that look professional.</p>
+							<div class="row g-4">
+								<div class="col-md-6 col-xl-4 course-item" data-course-level="intermediate" data-course-category="business" data-course-price="269">
+									<article class="card border-0 h-100 course-card">
+										<div class="position-relative">
+											<img class="card-img-top" src="../images/business_strategy.png" alt="Strategic Enterprise Value">
+											<span class="badge category-badge">Business</span>
+											<span class="badge level-badge">Intermediate</span>
+										</div>
+										<div class="card-body p-4 d-flex flex-column">
+											<h3 class="h5 mb-2">Strategic Enterprise Value</h3>
+											<p class="small text-secondary-emphasis mb-4">Break down business decisions with practical frameworks you can use for planning, prioritizing, and communicating with leadership.</p>
+											<div class="d-flex align-items-center gap-2 mb-4">
+												<img class="instructor-avatar" src="../images/elena_rodriguez.png" alt="Elena Rodriguez">
+												<span class="small fw-semibold">Elena Rodriguez</span>
+											</div>
+											<div class="d-flex justify-content-between align-items-center mb-3">
+												<span class="small text-secondary-emphasis">Course Fee</span>
+												<span class="course-price">$269</span>
+											</div>
+											<button class="btn btn-primary w-100 mt-auto">Enroll Now</button>
+										</div>
+									</article>
+								</div>
+
+								<div class="col-md-6 col-xl-4 course-item" data-course-level="intermediate" data-course-category="tech" data-course-price="299">
+									<article class="card border-0 h-100 course-card">
+										<div class="position-relative">
+											<img class="card-img-top" src="../images/programming_students.png" alt="Full-Stack System Design">
+											<span class="badge category-badge">Tech</span>
+											<span class="badge level-badge">Intermediate</span>
+										</div>
+										<div class="card-body p-4 d-flex flex-column">
+											<h3 class="h5 mb-2">Full-Stack System Design</h3>
+											<p class="small text-secondary-emphasis mb-4">Design complete web systems from backend structure to frontend experience, with attention to performance and maintainability.</p>
+											<div class="d-flex align-items-center gap-2 mb-4">
+												<img class="instructor-avatar" src="../images/sarah_jenkins.png" alt="Sarah Jenkins">
+												<span class="small fw-semibold">Sarah Jenkins</span>
+											</div>
+											<div class="d-flex justify-content-between align-items-center mb-3">
+												<span class="small text-secondary-emphasis">Course Fee</span>
+												<span class="course-price">$299</span>
+											</div>
+											<button class="btn btn-primary w-100 mt-auto">Enroll Now</button>
+										</div>
+									</article>
+								</div>
+
+								<div class="col-md-6 col-xl-4 course-item" data-course-level="intermediate" data-course-category="business" data-course-price="229">
+									<article class="card border-0 h-100 course-card">
+										<div class="position-relative">
+											<img class="card-img-top" src="../images/business_strategy.png" alt="Product Analytics in Action">
+											<span class="badge category-badge">Business</span>
+											<span class="badge level-badge">Intermediate</span>
+										</div>
+										<div class="card-body p-4 d-flex flex-column">
+											<h3 class="h5 mb-2">Product Analytics in Action</h3>
+											<p class="small text-secondary-emphasis mb-4">Move from dashboards to action by translating metrics into product decisions your team can execute with confidence.</p>
+											<div class="d-flex align-items-center gap-2 mb-4">
+												<img class="instructor-avatar" src="../images/male_professor.png" alt="Noah Carter">
+												<span class="small fw-semibold">Noah Carter</span>
+											</div>
+											<div class="d-flex justify-content-between align-items-center mb-3">
+												<span class="small text-secondary-emphasis">Course Fee</span>
+												<span class="course-price">$229</span>
+											</div>
+											<button class="btn btn-primary w-100 mt-auto">Enroll Now</button>
+										</div>
+									</article>
+								</div>
+							</div>
+						</section>
+
+						<section class="level-section mb-5" id="section-advanced" data-level-section="advanced">
+							<div class="level-section-head d-flex justify-content-between align-items-end mb-3">
+								<h2 class="h3 mb-0">Advanced</h2>
+								<span class="small text-secondary-emphasis">Lead complex, high-stakes work</span>
+							</div>
+							<p class="small text-secondary-emphasis mb-4">If you already have strong foundations, these tracks help you sharpen specialist skills and handle the kind of decisions that carry real responsibility.</p>
+							<div class="row g-4">
+								<div class="col-md-6 col-xl-4 course-item" data-course-level="advanced" data-course-category="tech" data-course-price="499">
+									<article class="card border-0 h-100 course-card">
+										<div class="position-relative">
+											<img class="card-img-top" src="../images/cybersecurity_lab.png" alt="Cybersecurity Architecture">
+											<span class="badge category-badge">Tech</span>
+											<span class="badge level-badge">Advanced</span>
+										</div>
+										<div class="card-body p-4 d-flex flex-column">
+											<h3 class="h5 mb-2">Cybersecurity Architecture</h3>
+											<p class="small text-secondary-emphasis mb-4">Plan secure systems at scale, model realistic threats, and learn how to protect products without slowing delivery.</p>
+											<div class="d-flex align-items-center gap-2 mb-4">
+												<img class="instructor-avatar" src="../images/marcus_thorne.png" alt="Dr. Marcus Thorne">
+												<span class="small fw-semibold">Dr. Marcus Thorne</span>
+											</div>
+											<div class="d-flex justify-content-between align-items-center mb-3">
+												<span class="small text-secondary-emphasis">Course Fee</span>
+												<span class="course-price">$499</span>
+											</div>
+											<button class="btn btn-primary w-100 mt-auto">Enroll Now</button>
+										</div>
+									</article>
+								</div>
+
+								<div class="col-md-6 col-xl-4 course-item" data-course-level="advanced" data-course-category="arts" data-course-price="429">
+									<article class="card border-0 h-100 course-card">
+										<div class="position-relative">
+											<img class="card-img-top" src="../images/male_professor.png" alt="Advanced Color Theory">
+											<span class="badge category-badge">Arts</span>
+											<span class="badge level-badge">Advanced</span>
+										</div>
+										<div class="card-body p-4 d-flex flex-column">
+											<h3 class="h5 mb-2">Advanced Color Theory</h3>
+											<p class="small text-secondary-emphasis mb-4">Use color with intention by combining psychology, contrast systems, and brand context across digital and visual media.</p>
+											<div class="d-flex align-items-center gap-2 mb-4">
+												<img class="instructor-avatar" src="../images/female_professor.png" alt="Sophia Lorenza">
+												<span class="small fw-semibold">Sophia Lorenza</span>
+											</div>
+											<div class="d-flex justify-content-between align-items-center mb-3">
+												<span class="small text-secondary-emphasis">Course Fee</span>
+												<span class="course-price">$429</span>
+											</div>
+											<button class="btn btn-primary w-100 mt-auto">Enroll Now</button>
+										</div>
+									</article>
+								</div>
+
+								<div class="col-md-6 col-xl-4 course-item" data-course-level="advanced" data-course-category="tech" data-course-price="549">
+									<article class="card border-0 h-100 course-card">
+										<div class="position-relative">
+											<img class="card-img-top" src="../images/cybersecurity_lab.png" alt="Cloud Security Operations">
+											<span class="badge category-badge">Tech</span>
+											<span class="badge level-badge">Advanced</span>
+										</div>
+										<div class="card-body p-4 d-flex flex-column">
+											<h3 class="h5 mb-2">Cloud Security Operations</h3>
+											<p class="small text-secondary-emphasis mb-4">Build advanced incident response playbooks and secure cloud workloads across teams, tools, and real production pressure.</p>
+											<div class="d-flex align-items-center gap-2 mb-4">
+												<img class="instructor-avatar" src="../images/female_professor.png" alt="Mira Hassan">
+												<span class="small fw-semibold">Mira Hassan</span>
+											</div>
+											<div class="d-flex justify-content-between align-items-center mb-3">
+												<span class="small text-secondary-emphasis">Course Fee</span>
+												<span class="course-price">$549</span>
+											</div>
+											<button class="btn btn-primary w-100 mt-auto">Enroll Now</button>
+										</div>
+									</article>
+								</div>
+							</div>
+						</section>
+
+							<div class="course-empty-state d-none" id="noCoursesMessage">
+								<p class="mb-0">No courses matched these filters. Try a different combination or clear filters to see the full catalog.</p>
+							</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer pt-5 pb-4 mt-4">
+    <div class="container-xl">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h3 class="h4 mb-3 brand-wordmark"><img src="../images/logo.png" alt="synergix logo" height="34" class="d-inline-block align-middle me-2">synergix</h3>
+          <p class="mb-3 text-secondary-emphasis">synergix helps learners turn goals into outcomes through structured programs, project-based progress, and direct mentorship from experienced professionals.</p>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="h6 text-uppercase mb-3">Platform</h4>
+          <ul class="list-unstyled d-grid gap-2">
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="jobs.html">Careers at synergix</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="campus.html">Campus Life</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h4 class="h6 text-uppercase mb-3">Support</h4>
+          <ul class="list-unstyled d-grid gap-2">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html" class="fw-semibold">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="h6 text-uppercase mb-3">Newsletter</h4>
+          <p class="small text-secondary-emphasis">Get helpful updates on new cohorts, learning resources, and advisor sessions.</p>
+          <form class="d-grid gap-2">
+            <input class="form-control" type="email" placeholder="Email address">
+            <button class="btn btn-primary" type="button">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <hr class="my-4">
+      <p class="mb-0 small text-secondary-emphasis">&copy; 2026 synergix. All rights reserved.</p>
+    </div>
+  </footer>
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+	<script>
+		(() => {
+			const levelInputs = Array.from(document.querySelectorAll('input[name="level"]'));
+			const categoryInputs = Array.from(document.querySelectorAll('input[name="category"]'));
+			const priceInputs = Array.from(document.querySelectorAll('input[name="price"]'));
+			const applyBtn = document.getElementById('applyCourseFilter');
+			const clearBtn = document.getElementById('clearCourseFilter');
+			const resultText = document.getElementById('filterResultCount');
+			const courseItems = Array.from(document.querySelectorAll('.course-item'));
+			const levelSections = Array.from(document.querySelectorAll('[data-level-section]'));
+			const emptyState = document.getElementById('noCoursesMessage');
+
+			function isPriceMatch(priceValue, selectedPriceRanges) {
+				if (selectedPriceRanges.length === 0) {
+					return true;
+				}
+
+				return selectedPriceRanges.some((range) => {
+					if (range === 'under-200') {
+						return priceValue < 200;
+					}
+
+					if (range === '200-399') {
+						return priceValue >= 200 && priceValue <= 399;
+					}
+
+					if (range === '400-plus') {
+						return priceValue >= 400;
+					}
+
+					return false;
+				});
+			}
+
+			function applyFilters() {
+				const selectedLevels = levelInputs
+					.filter((input) => input.checked)
+					.map((input) => input.value);
+
+				const selectedCategories = categoryInputs
+					.filter((input) => input.checked)
+					.map((input) => input.value);
+
+				const selectedPriceRanges = priceInputs
+					.filter((input) => input.checked)
+					.map((input) => input.value);
+
+				let visibleCount = 0;
+
+				courseItems.forEach((item) => {
+					const level = item.dataset.courseLevel;
+					const category = item.dataset.courseCategory;
+					const priceValue = Number(item.dataset.coursePrice || 0);
+					const isLevelMatch = selectedLevels.length === 0 || selectedLevels.includes(level);
+					const isCategoryMatch = selectedCategories.length === 0 || selectedCategories.includes(category);
+					const isPriceRangeMatch = isPriceMatch(priceValue, selectedPriceRanges);
+					const isVisible = isLevelMatch && isCategoryMatch && isPriceRangeMatch;
+					item.classList.toggle('d-none', !isVisible);
+					if (isVisible) {
+						visibleCount += 1;
+					}
+				});
+
+				levelSections.forEach((section) => {
+					const hasVisibleCourse = Array.from(section.querySelectorAll('.course-item')).some((item) => !item.classList.contains('d-none'));
+					section.classList.toggle('d-none', !hasVisibleCourse);
+				});
+
+				emptyState.classList.toggle('d-none', visibleCount > 0);
+
+				if (selectedLevels.length === 0 && selectedCategories.length === 0 && selectedPriceRanges.length === 0) {
+					resultText.textContent = `Showing all ${visibleCount} courses`;
+					return;
+				}
+
+				resultText.textContent = `Showing ${visibleCount} course${visibleCount === 1 ? '' : 's'} for selected filters`;
+			}
+
+			applyBtn.addEventListener('click', applyFilters);
+			clearBtn.addEventListener('click', () => {
+				[...levelInputs, ...categoryInputs, ...priceInputs].forEach((input) => {
+					input.checked = false;
+				});
+				applyFilters();
+			});
+
+			applyFilters();
+		})();
+	</script>
+</body>
+</html>
+
+
