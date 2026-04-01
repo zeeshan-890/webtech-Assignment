@@ -108,6 +108,23 @@ h4,
 	box-shadow: 0 16px 35px rgba(20, 35, 64, 0.09);
 }
 
+.campus-life-grid {
+	display: grid;
+	gap: 1rem;
+}
+
+.campus-life-main {
+	grid-area: main;
+}
+
+.campus-life-side-a {
+	grid-area: side-a;
+}
+
+.campus-life-side-b {
+	grid-area: side-b;
+}
+
 .tall-card {
 	min-height: 32rem;
 }
@@ -130,13 +147,6 @@ h4,
 
 .gallery-card:hover .gallery-overlay {
 	opacity: 1;
-}
-
-.floating-note {
-	position: absolute;
-	left: 1rem;
-	bottom: 1rem;
-	background: rgba(255, 255, 255, 0.88);
 }
 
 .calendar-link {
@@ -234,6 +244,15 @@ h4,
 
 .site-footer a:hover {
 	color: var(--atelier-primary);
+}
+
+@media (min-width: 992px) {
+	.campus-life-grid {
+		grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+		grid-template-areas:
+			"main side-a"
+			"main side-b";
+	}
 }
 
 @media (max-width: 991.98px) {
